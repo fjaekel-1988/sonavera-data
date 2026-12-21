@@ -11,7 +11,9 @@ Thank you to the MusicBrainz community for collecting this data.
 
 Instruments and voice types of artists come from [Wikidata](https://www.wikidata.org) (CC0). Albums that MusicBrainz
 does not list come from the monthly [Discogs data dump](https://data.discogs.com) (CC0); only the year, type and label
-of each album are used, never the Discogs API.
+of each album are used, never the Discogs API. Track popularity comes from the
+[ListenBrainz](https://listenbrainz.org) statistics dump (CC0): only totals per artist and title, nothing about
+individual users.
 
 These tables are likewise released under CC0.
 
@@ -35,3 +37,4 @@ downloading the whole file.
 | aalbums.sdb | artist → all album titles (for tolerant matching) |
 | ainstr.sdb | artist name → instruments, voice type, conductor (Wikidata), orchestra or choir (MusicBrainz) |
 | discogs.sdb | artist + title → albums missing from MusicBrainz: Discogs ID, year, type, label |
+| popular.sdb | artist → titles with the number of listeners who have them among their most played |
