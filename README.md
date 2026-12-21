@@ -1,12 +1,17 @@
 # Sonavera Data
 
-Read-only lookup tables for the Sonavera music app, extracted from the MusicBrainz database dump.
+Read-only lookup tables for the Sonavera music app, extracted from the MusicBrainz database dump, with additions from
+Wikidata and the Discogs data dump.
 
 ## Source and licence
 
 The data comes from the [MusicBrainz](https://musicbrainz.org) database dump (core data, released into the public
 domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/)). MusicBrainz tags and genres are not included.
 Thank you to the MusicBrainz community for collecting this data.
+
+Instruments and voice types of artists come from [Wikidata](https://www.wikidata.org) (CC0). Albums that MusicBrainz
+does not list come from the monthly [Discogs data dump](https://data.discogs.com) (CC0); only the year, type and label
+of each album are used, never the Discogs API.
 
 These tables are likewise released under CC0.
 
@@ -27,3 +32,6 @@ downloading the whole file.
 | groups.sdb | release group ID → type, label, date, rating, Wikidata ID |
 | credits.sdb | release group ID → credits per release |
 | works.sdb | performer + composer → release groups with their works |
+| aalbums.sdb | artist → all album titles (for tolerant matching) |
+| ainstr.sdb | artist name → instruments, voice type, conductor (Wikidata), orchestra or choir (MusicBrainz) |
+| discogs.sdb | artist + title → albums missing from MusicBrainz: Discogs ID, year, type, label |
