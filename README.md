@@ -14,7 +14,7 @@ Instruments and voice types of artists come from [Wikidata](https://www.wikidata
 does not list come from the monthly [Discogs data dump](https://data.discogs.com) (CC0); only the year, type and label
 of each album are used, never the Discogs API. Track popularity comes from the
 [ListenBrainz](https://listenbrainz.org) statistics dump (CC0): only totals per title and album, nothing about
-individual users.
+individual users, and similar artists computed from it.
 
 These tables are likewise released under CC0.
 
@@ -37,6 +37,7 @@ downloading the whole file.
 | works.sdb | performer + composer → release groups with their works |
 | aalbums.sdb | artist → all album titles (for tolerant matching) |
 | ainstr.sdb | artist name → instruments, voice type, conductor (Wikidata), orchestra or choir (MusicBrainz) |
+| similar.sdb | artist name → similar artists (names only, most similar first) |
 | discogs.sdb | artist + title → albums missing from MusicBrainz: Discogs ID, year, type, label |
 | rglisten.sdb | release group ID → number of listeners who have the album among their most played |
 | popular.sdb | artist → titles with the number of listeners who have them among their most played |
