@@ -18,6 +18,8 @@ individual users, and similar artists computed from it.
 
 These tables are likewise released under CC0.
 
+This applies to the .sdb files listed below; the .bin files are application data of Sonavera and are not covered.
+
 ## Format
 
 Each release contains a `manifest.json` and several `.sdb` files. An `.sdb` file is a hash table of LZMA-compressed
